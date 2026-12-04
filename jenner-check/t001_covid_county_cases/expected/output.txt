@@ -1,0 +1,229 @@
+                                                   The Jenner System                18:05 Friday, December 4, 2026     1
+
+                                                  The MEANS Procedure
+
+                 Variable          N             Mean          Std Dev         Minimum          Maximum
+                 --------------------------------------------------------------------------------------
+                 aug_cases_2021    9    19000.0000000    21093.5416656     500.0000000    50000.0000000
+                 sep_cases_2021    9    10422.2222222    10356.3721662     800.0000000    30000.0000000
+                 oct_cases_2021    9     4111.1111111     3629.5469567     500.0000000    10000.0000000
+                 nov_cases_2021    9     3388.8888889     3525.0689513     400.0000000    10000.0000000
+                 dec_cases_2021    9    17833.3333333    16844.8063212     300.0000000    40000.0000000
+                 --------------------------------------------------------------------------------------
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026     2
+
+                                                                           aug_
+                                                                          cases_
+                                       Obs    county_name        state     2021
+
+                                        1     Maricopa County     AZ       50000
+                                        2     Harris County       TX       50000
+                                        3     Cook County         IL       40000
+                                        4     Travis County       TX        9000
+                                        5     Pima County         AZ        7000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026     3
+
+                                                                            sep_
+                                                                           cases_
+                                       Obs    county_name         state     2021
+
+                                        1     Cook County          IL       30000
+                                        2     Maricopa County      AZ       20000
+                                        3     Harris County        TX       20000
+                                        4     Jefferson County     AL        8000
+                                        5     Wayne County         MI        7000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026     4
+
+                                                                            oct_
+                                                                           cases_
+                                       Obs    county_name         state     2021
+
+                                        1     Maricopa County      AZ       10000
+                                        2     Cook County          IL       10000
+                                        3     Harris County        TX        5000
+                                        4     Wayne County         MI        4000
+                                        5     Jefferson County     AL        3000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026     5
+
+                                                                            nov_
+                                                                           cases_
+                                       Obs    county_name         state     2021
+
+                                        1     Maricopa County      AZ       10000
+                                        2     Wayne County         MI        8000
+                                        3     Harris County        TX        5000
+                                        4     Cook County          IL        3000
+                                        5     Jefferson County     AL        1500
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026     6
+
+                                                                           dec_
+                                                                          cases_
+                                       Obs    county_name        state     2021
+
+                                        1     Maricopa County     AZ       40000
+                                        2     Harris County       TX       40000
+                                        3     Cook County         IL       37000
+                                        4     Wayne County        MI       20000
+                                        5     Travis County       TX        9000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026     7
+
+                                                  The MEANS Procedure
+
+            Variable                 N             Mean          Std Dev           Minimum          Maximum
+            -----------------------------------------------------------------------------------------------
+            aug_cases_change_2021    9     6877.7777778     9863.2877097     -1000.0000000    20000.0000000
+            sep_cases_change_2021    9    -8577.7777778    12723.6765302    -30000.0000000     2000.0000000
+            oct_cases_change_2021    9    -6311.1111111     7122.7530570    -20000.0000000     -300.0000000
+            nov_cases_change_2021    9     -722.2222222     2836.7136698     -7000.0000000     4000.0000000
+            dec_cases_change_2021    9    14444.4444444    14424.1213867      -100.0000000    35000.0000000
+            -----------------------------------------------------------------------------------------------
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026     8
+
+                                                                            aug_
+                                                                           cases_
+                                                                          change_
+                                      Obs    county_name         state      2021
+
+                                       1     Pima County          AZ       -1000
+                                       2     Autauga County       AL        -100
+                                       3     Jefferson County     AL           0
+                                       4     Baldwin County       AL        1000
+                                       5     Travis County        TX        1000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026     9
+
+                                                                            sep_
+                                                                           cases_
+                                                                          change_
+                                       Obs    county_name        state      2021
+
+                                        1     Maricopa County     AZ       -30000
+                                        2     Harris County       TX       -30000
+                                        3     Cook County         IL       -10000
+                                        4     Travis County       TX        -6000
+                                        5     Pima County         AZ        -4000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026    10
+
+                                                                            oct_
+                                                                           cases_
+                                                                          change_
+                                      Obs    county_name         state      2021
+
+                                       1     Cook County          IL       -20000
+                                       2     Harris County        TX       -15000
+                                       3     Maricopa County      AZ       -10000
+                                       4     Jefferson County     AL        -5000
+                                       5     Wayne County         MI        -3000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026    11
+
+                                                                            nov_
+                                                                           cases_
+                                                                          change_
+                                      Obs    county_name         state      2021
+
+                                       1     Cook County          IL       -7000
+                                       2     Jefferson County     AL       -1500
+                                       3     Pima County          AZ       -1000
+                                       4     Baldwin County       AL        -900
+                                       5     Autauga County       AL        -100
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026    12
+
+                                                                            dec_
+                                                                           cases_
+                                                                          change_
+                                      Obs    county_name         state      2021
+
+                                       1     Autauga County       AL        -100
+                                       2     Baldwin County       AL        1100
+                                       3     Jefferson County     AL        4000
+                                       4     Pima County          AZ        6000
+                                       5     Travis County        TX        8000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026    13
+
+                                                  The MEANS Procedure
+
+            Variable                 N             Mean          Std Dev           Minimum          Maximum
+            -----------------------------------------------------------------------------------------------
+            aug_cases_change_2021    9     6877.7777778     9863.2877097     -1000.0000000    20000.0000000
+            sep_cases_change_2021    9    -8577.7777778    12723.6765302    -30000.0000000     2000.0000000
+            oct_cases_change_2021    9    -6311.1111111     7122.7530570    -20000.0000000     -300.0000000
+            nov_cases_change_2021    9     -722.2222222     2836.7136698     -7000.0000000     4000.0000000
+            dec_cases_change_2021    9    14444.4444444    14424.1213867      -100.0000000    35000.0000000
+            -----------------------------------------------------------------------------------------------
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026    14
+
+                                                                            aug_
+                                                                           cases_
+                                                                          change_
+                                       Obs    county_name        state      2021
+
+                                        1     Maricopa County     AZ       20000
+                                        2     Cook County         IL       20000
+                                        3     Harris County       TX       20000
+                                        4     Baldwin County      AL        1000
+                                        5     Travis County       TX        1000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026    15
+
+                                                                            sep_
+                                                                           cases_
+                                                                          change_
+                                      Obs    county_name         state      2021
+
+                                       1     Jefferson County     AL        2000
+                                       2     Wayne County         MI        1000
+                                       3     Autauga County       AL         300
+                                       4     Baldwin County       AL        -500
+                                       5     Pima County          AZ       -4000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026    16
+
+                                                                           oct_
+                                                                          cases_
+                                                                         change_
+                                       Obs    county_name       state      2021
+
+                                        1     Autauga County     AL        -300
+                                        2     Baldwin County     AL        -500
+                                        3     Pima County        AZ       -1000
+                                        4     Travis County      TX       -2000
+                                        5     Wayne County       MI       -3000
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026    17
+
+                                                                            nov_
+                                                                           cases_
+                                                                          change_
+                                       Obs    county_name        state      2021
+
+                                        1     Wayne County        MI        4000
+                                        2     Maricopa County     AZ           0
+                                        3     Harris County       TX           0
+                                        4     Travis County       TX           0
+                                        5     Autauga County      AL        -100
+
+                                                   The Jenner System                18:05 Friday, December 4, 2026    18
+
+                                                                            dec_
+                                                                           cases_
+                                                                          change_
+                                       Obs    county_name        state      2021
+
+                                        1     Harris County       TX       35000
+                                        2     Cook County         IL       34000
+                                        3     Maricopa County     AZ       30000
+                                        4     Wayne County        MI       12000
+                                        5     Travis County       TX        8000
+

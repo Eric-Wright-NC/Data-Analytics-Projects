@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_covid_county_cases",
+  "source_file": "Project Part 2.sas",
+  "source_blob_sha": "2d4137b381d5b72a9e374c63f14e0f22079983d3",
+  "source_commit": "cb00c36d7c05a13e0047790476ba8f86001af529",
+  "notes": "COVID county case-change analysis; PROC IMPORT of the xlsx replaced by a 10-row inline sample with the same column names, libname pointed at '.'; all DATA/MEANS/SORT/PRINT steps unchanged."
+}
