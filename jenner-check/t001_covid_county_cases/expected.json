@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-04T18:05:40.595919Z",
+  "_captured_run_id": "r_911668075b0749da960aafb49c66b0d5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set BAS150.COVID has 10 observations and 9 variables.",
+    "NOTE: Processing inline DATALINES (10 lines)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
